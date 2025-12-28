@@ -1,25 +1,35 @@
-import logo from './logo.svg';
+// src/App.js
+import React, { useState } from 'react';
 import './App.css';
+import './styles/CategoryPage.css';
+import CategoryPage from './pages/CategoryPage';
+import genres from './data/genres';
 
 function App() {
+  const [selectedGenre, setSelectedGenre] = useState(genres[0]);
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1 style={{ color: 'white' }}>🎥 Movie Explorer</h1>
+      <div className="genre-buttons">
+        {genres.map((genre) => (
+          <button
+            key={genre.id}
+            onClick={() => setSelectedGenre(genre)}
+            className={`genre-button ${
+              genre.id === selectedGenre.id ? 'active' : ''
+            }`}
+          >
+            {genre.name}
+          </button>
+        ))}
+      </div>
+
+      <CategoryPage genreId={selectedGenre.id} genreName={selectedGenre.name} />
     </div>
   );
 }
 
+
 export default App;
+

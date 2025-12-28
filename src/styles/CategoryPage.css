@@ -1,0 +1,33 @@
+/* CategoryPage.css */
+.category-page {
+  padding: 2rem;
+  margin-top: 4rem; /* add margin to push it down */
+  color: #ffffff; /* make sure text is visible */
+  background-color: #121212; /* dark background */
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.category-page {
+    padding: 20px;
+    background: #121212;
+    min-height: 100vh;
+  }
+  .movie-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    justify-content: center; /* Center the grid itself */
+    align-items: center;
+    margin: 0 auto; /* Center the grid container */
+    padding: 20px;
+    max-width: 1200px; /* Optional: keep grid from becoming too wide */
+  }
+  .movie-card:hover {
+    box-shadow: 0 0 15px #39ff14, 0 0 30px #ff073a;
+  }
+    
+  

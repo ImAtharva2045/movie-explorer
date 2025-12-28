@@ -1,0 +1,21 @@
+/* MovieCard.css */
+.movie-card {
+    background: #1c1c1c;
+    color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 200px;
+    margin: 10px;
+    transition: transform 0.2s ease;
+  }
+  .movie-card:hover {
+    transform: scale(1.05);
+  }
+  .movie-info {
+    padding: 10px;
+  }
+  .movie-info h3 {
+    margin: 5px 0;
+    font-size: 1rem;
+  }
+  
